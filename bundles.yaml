@@ -13,9 +13,9 @@ bundles:
   - id: freecad-mcp
     name: FreeCAD MCP
     upstream: https://github.com/neka-nat/freecad-mcp
-    tag: v0.1.32
-    commit: 246f608d5de49089aadc41d2d91cfce2ad8a44cd
-    version: 0.1.32
+    tag: v0.1.33
+    commit: 72ec8af8c2dd44455532c2aed643e93ff9cb7512
+    version: 0.1.33
     licence: MIT                      # LICENSE at the tag; GitHub licence detection: MIT
     licenceFile: LICENSE
     # From pyproject.toml [project] description at the tag.
